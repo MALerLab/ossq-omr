@@ -44,7 +44,7 @@ versions/               # entire directory: packaged builds of past dataset vers
 The bulk derived artifacts — rendered PDFs/images and the symbolic formats (`.lmxe`/`.plmxe`/`.rlmxe`, `.krn`/`.ekrn`, `.abc`/`.eabc`) — are published separately:
 
 - **Zenodo** (versioned DOI): <!-- TODO: Zenodo DOI --> (link TBD)
-- **Hugging Face**: (link TBD)
+- **Hugging Face**: [huggingface.co/datasets/MALer-Lab/ossq-omr](https://huggingface.co/datasets/MALer-Lab/ossq-omr)
 
 See [Regenerating derived formats](#regenerating-derived-formats) below to build them yourself instead.
 
